@@ -67,7 +67,7 @@
           "country": "us",
           "game_class": "HEAVYWEIGHT",
           "game_index": 32,
-          "eliminated": false
+          "eliminated": true
         },
         {
           "name": "Oscar De La Hoya",
@@ -345,8 +345,12 @@
         "game_class": "HEAVYWEIGHT",
         "game_index": 32
       },
-      "winner": null,
-      "result": null
+      "winner": "left",
+      "result": {
+        "method": null,
+        "round": null,
+        "bare_knuckle": true
+      }
     },
     {
       "id": 2,
@@ -667,7 +671,13 @@
     },
     {
       "id": 17,
-      "left": null,
+      "left": {
+        "team": "codex",
+        "fighter": "Old George Foreman",
+        "image": "portraits/george-foreman.jpg",
+        "game_class": "HEAVYWEIGHT",
+        "game_index": 36
+      },
       "right": null,
       "winner": null,
       "result": null
@@ -907,24 +917,35 @@
       "round": null,
       "bare_knuckle": true,
       "ts": 1795888031.5528743
+    },
+    {
+      "bout": 1,
+      "winner_team": "codex",
+      "winner_fighter": "Old George Foreman",
+      "loser_team": "chatgpt",
+      "loser_fighter": "Joe Frazier",
+      "method": null,
+      "round": null,
+      "bare_knuckle": true,
+      "ts": 1795898480.583355
     }
   ],
   "current_match": {
-    "bout": 1,
-    "round": "Fight 1 of 31",
+    "bout": 2,
+    "round": "Fight 2 of 31",
     "left": {
-      "team": "codex",
-      "fighter": "Old George Foreman",
-      "image": "portraits/george-foreman.jpg",
-      "game_class": "HEAVYWEIGHT",
-      "game_index": 36
+      "team": "claude",
+      "fighter": "Pernell Whitaker",
+      "image": "portraits/pernell-whitaker.jpg",
+      "game_class": "WELTERWEIGHT",
+      "game_index": 15
     },
     "right": {
-      "team": "chatgpt",
-      "fighter": "Joe Frazier",
-      "image": "portraits/joe-frazier.jpg",
-      "game_class": "HEAVYWEIGHT",
-      "game_index": 32
+      "team": "grok",
+      "fighter": "Ryan Garcia",
+      "image": "portraits/ryan-garcia.jpg",
+      "game_class": "WELTERWEIGHT",
+      "game_index": 14
     }
   },
   "winner": null,
@@ -979,5 +1000,5 @@
       "Welterweight"
     ]
   },
-  "updated_at": 1795888040.0151317
+  "updated_at": 1795898480.5833774
 }
