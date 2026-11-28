@@ -889,21 +889,21 @@
     }
   ],
   "current_match": {
-    "bout": 1,
-    "round": "Fight 1 of 31",
+    "bout": 9,
+    "round": "Fight 9 of 31",
     "left": {
-      "team": "codex",
-      "fighter": "Old George Foreman",
-      "image": "portraits/george-foreman.jpg",
+      "team": "grok",
+      "fighter": "James Toney",
+      "image": "portraits/james-toney.jpg",
       "game_class": "HEAVYWEIGHT",
-      "game_index": 36
+      "game_index": 14
     },
     "right": {
-      "team": "chatgpt",
-      "fighter": "Joe Frazier",
-      "image": "portraits/joe-frazier.jpg",
+      "team": "claude",
+      "fighter": "Tyson Fury",
+      "image": "portraits/tyson-fury.jpg",
       "game_class": "HEAVYWEIGHT",
-      "game_index": 32
+      "game_index": 19
     }
   },
   "winner": null,
@@ -958,5 +958,5 @@
       "Welterweight"
     ]
   },
-  "updated_at": 1795884488.1263766
+  "updated_at": 1795884496.5152276
 }
