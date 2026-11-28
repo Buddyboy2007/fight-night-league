@@ -271,7 +271,7 @@
           "country": "us",
           "game_class": "WELTERWEIGHT",
           "game_index": 14,
-          "eliminated": false
+          "eliminated": true
         },
         {
           "name": "Teofimo Lopez",
@@ -368,8 +368,12 @@
         "game_class": "WELTERWEIGHT",
         "game_index": 14
       },
-      "winner": null,
-      "result": null
+      "winner": "left",
+      "result": {
+        "method": "DEC",
+        "round": null,
+        "bare_knuckle": true
+      }
     },
     {
       "id": 3,
@@ -678,7 +682,13 @@
         "game_class": "HEAVYWEIGHT",
         "game_index": 36
       },
-      "right": null,
+      "right": {
+        "team": "claude",
+        "fighter": "Pernell Whitaker",
+        "image": "portraits/pernell-whitaker.jpg",
+        "game_class": "WELTERWEIGHT",
+        "game_index": 15
+      },
       "winner": null,
       "result": null
     },
@@ -928,24 +938,35 @@
       "round": null,
       "bare_knuckle": true,
       "ts": 1795898480.583355
+    },
+    {
+      "bout": 2,
+      "winner_team": "claude",
+      "winner_fighter": "Pernell Whitaker",
+      "loser_team": "grok",
+      "loser_fighter": "Ryan Garcia",
+      "method": "DEC",
+      "round": null,
+      "bare_knuckle": true,
+      "ts": 1795904872.902997
     }
   ],
   "current_match": {
-    "bout": 2,
-    "round": "Fight 2 of 31",
+    "bout": 3,
+    "round": "Fight 3 of 31",
     "left": {
-      "team": "claude",
-      "fighter": "Pernell Whitaker",
-      "image": "portraits/pernell-whitaker.jpg",
-      "game_class": "WELTERWEIGHT",
-      "game_index": 15
+      "team": "codex",
+      "fighter": "Peter Manfredo Jr.",
+      "image": "portraits/peter-manfredo-jr.jpg",
+      "game_class": "MIDDLEWEIGHT",
+      "game_index": 5
     },
     "right": {
-      "team": "grok",
-      "fighter": "Ryan Garcia",
-      "image": "portraits/ryan-garcia.jpg",
-      "game_class": "WELTERWEIGHT",
-      "game_index": 14
+      "team": "claude",
+      "fighter": "Keyshawn Hayes",
+      "image": "portraits/keyshawn-hayes.jpg",
+      "game_class": "MIDDLEWEIGHT",
+      "game_index": 18
     }
   },
   "winner": null,
@@ -1000,5 +1021,5 @@
       "Welterweight"
     ]
   },
-  "updated_at": 1795898488.9591799
+  "updated_at": 1795904872.9030244
 }
