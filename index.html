@@ -306,6 +306,17 @@ body.prof::before{inset:-20%;transform:none;filter:none;opacity:.42;
 @media (prefers-reduced-motion:reduce){body::before{animation:none!important}}
 .bgv{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
 .bgv.on{opacity:1}
+#ptitle>*,#demoBanner>*,#view>*,#bracketPane,.wrap>footer{
+  transition:translate .85s cubic-bezier(.2,.9,.25,1.12) var(--d,0ms),rotate .85s cubic-bezier(.2,.9,.25,1.12) var(--d,0ms)}
+body.hid #ptitle>*,body.hid #demoBanner>*,body.hid #view>*,body.hid #bracketPane,body.hid .wrap>footer{
+  transition-delay:var(--do,0ms);pointer-events:none;translate:calc(-100vw - 100%) 0;rotate:-9deg}
+body.hid #ptitle>:nth-child(even),body.hid #demoBanner>:nth-child(even),body.hid #view>:nth-child(even){translate:calc(100vw + 100%) 0;rotate:9deg}
+#hideBtn{margin-left:8px;font:900 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);cursor:pointer;
+  padding:8px 14px;border-radius:999px;border:1px solid rgba(255,209,102,.55);background:linear-gradient(135deg,rgba(255,209,102,.2),rgba(255,255,255,.03));
+  box-shadow:0 0 14px rgba(255,209,102,.16);transition:.15s}
+#hideBtn:hover{color:#fff;border-color:var(--gold);box-shadow:0 0 20px rgba(255,209,102,.4)}
+body.hid #hideBtn{color:#07090d;background:var(--gold)}
+@media (prefers-reduced-motion:reduce){#ptitle>*,#demoBanner>*,#view>*,#bracketPane,.wrap>footer{transition-duration:.01s!important}}
 body.hasbg::after{background:linear-gradient(180deg,rgba(5,7,11,.35),rgba(5,7,11,.6) 60%,rgba(5,7,11,.85))}
 .topbar,.wrap,#listen{position:relative;z-index:1}
 #listen{position:fixed;z-index:40}
@@ -518,6 +529,7 @@ input:focus,select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,2
   <div class="brand" onclick="go('home')"><i></i>FIGHT NIGHT <b>FOREVER</b> LEAGUE</div>
   <nav id="nav"></nav>
   <div class="live"><span class="dot" id="dot"></span><span id="liveTxt">loading…</span></div>
+  <button id="hideBtn" type="button" aria-pressed="false">Hide screens</button>
 </div></div>
 <div class="wrap">
   <div id="demoBanner"></div>
@@ -1331,6 +1343,29 @@ load();
     vids[0].play().catch(() => {});
     prime(vids[1]);
   }).catch(() => {});
+})();
+(() => {
+  const btn = document.getElementById('hideBtn');
+  const slots = ['ptitle', 'demoBanner', 'view'].map((id) => document.getElementById(id));
+  const tag = () => {
+    const items = [];
+    slots.forEach((s) => items.push(...s.children));
+    items.push(document.getElementById('bracketPane'), document.querySelector('.wrap>footer'));
+    const step = Math.max(40, Math.min(160, 1500 / items.length));
+    items.forEach((el, i) => {
+      if (!el) return;
+      el.style.setProperty('--d', Math.round(i * step) + 'ms');
+      el.style.setProperty('--do', Math.round(i * step * 0.4) + 'ms');
+    });
+  };
+  slots.forEach((s) => new MutationObserver(tag).observe(s, { childList: true }));
+  tag();
+  btn.addEventListener('click', () => {
+    tag();
+    const hid = document.body.classList.toggle('hid');
+    btn.setAttribute('aria-pressed', hid);
+    btn.textContent = hid ? 'Show screens' : 'Hide screens';
+  });
 })();
 </script>
 </body>
