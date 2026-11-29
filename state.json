@@ -994,21 +994,21 @@
     }
   ],
   "current_match": {
-    "bout": 5,
-    "round": "Fight 5 of 31",
+    "bout": 24,
+    "round": "Fight 24 of 31",
     "left": {
-      "team": "codex",
-      "fighter": "Andy Ruiz Jr.",
-      "image": "portraits/andy-ruiz-jr.jpg",
+      "team": "grok",
+      "fighter": "Lancero Dennett",
+      "image": "portraits/lance-dennett.jpg",
       "game_class": "HEAVYWEIGHT",
-      "game_index": 4
+      "game_index": 20
     },
     "right": {
       "team": "claude",
-      "fighter": "Deontay Wilder",
-      "image": "portraits/deontay-wilder.jpg",
-      "game_class": "HEAVYWEIGHT",
-      "game_index": 11
+      "fighter": "Thomas Hearns",
+      "image": "portraits/thomas-hearns.jpg",
+      "game_class": "MIDDLEWEIGHT",
+      "game_index": 16
     }
   },
   "winner": null,
@@ -1063,5 +1063,5 @@
       "Welterweight"
     ]
   },
-  "updated_at": 1795915300.1633666
+  "updated_at": 1795934869.0426023
 }
