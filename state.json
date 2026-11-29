@@ -173,7 +173,7 @@
           "country": "us",
           "game_class": "MIDDLEWEIGHT",
           "game_index": 5,
-          "eliminated": false
+          "eliminated": true
         },
         {
           "name": "Janibek Alimkhanuly",
@@ -391,8 +391,12 @@
         "game_class": "MIDDLEWEIGHT",
         "game_index": 18
       },
-      "winner": null,
-      "result": null
+      "winner": "right",
+      "result": {
+        "method": "DEC",
+        "round": null,
+        "bare_knuckle": true
+      }
     },
     {
       "id": 4,
@@ -694,7 +698,13 @@
     },
     {
       "id": 18,
-      "left": null,
+      "left": {
+        "team": "claude",
+        "fighter": "Keyshawn Hayes",
+        "image": "portraits/keyshawn-hayes.jpg",
+        "game_class": "MIDDLEWEIGHT",
+        "game_index": 18
+      },
       "right": null,
       "winner": null,
       "result": null
@@ -949,24 +959,35 @@
       "round": null,
       "bare_knuckle": true,
       "ts": 1795904872.902997
+    },
+    {
+      "bout": 3,
+      "winner_team": "claude",
+      "winner_fighter": "Keyshawn Hayes",
+      "loser_team": "codex",
+      "loser_fighter": "Peter Manfredo Jr.",
+      "method": "DEC",
+      "round": null,
+      "bare_knuckle": true,
+      "ts": 1795914717.383616
     }
   ],
   "current_match": {
-    "bout": 3,
-    "round": "Fight 3 of 31",
+    "bout": 4,
+    "round": "Fight 4 of 31",
     "left": {
-      "team": "codex",
-      "fighter": "Peter Manfredo Jr.",
-      "image": "portraits/peter-manfredo-jr.jpg",
-      "game_class": "MIDDLEWEIGHT",
-      "game_index": 5
+      "team": "grok",
+      "fighter": "Arturo Godoy",
+      "image": "portraits/arturo-godoy.jpg",
+      "game_class": "HEAVYWEIGHT",
+      "game_index": 21
     },
     "right": {
-      "team": "claude",
-      "fighter": "Keyshawn Hayes",
-      "image": "portraits/keyshawn-hayes.jpg",
-      "game_class": "MIDDLEWEIGHT",
-      "game_index": 18
+      "team": "chatgpt",
+      "fighter": "Mike Tyson",
+      "image": "portraits/mike-tyson.jpg",
+      "game_class": "HEAVYWEIGHT",
+      "game_index": 28
     }
   },
   "winner": null,
@@ -1021,5 +1042,5 @@
       "Welterweight"
     ]
   },
-  "updated_at": 1795904881.3378532
+  "updated_at": 1795914717.38365
 }
